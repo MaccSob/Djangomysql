@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+{%block content %}
+<h1>Menu</h1>
+<div class="column">
+    {% for item in menu %}
+    <p>
+        ({item.name})
+    </p>
+    {% endfor %}
+</div>
+{% endblock %}
